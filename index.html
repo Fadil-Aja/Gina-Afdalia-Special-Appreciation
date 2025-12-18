@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat, Gina Afdalia</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* ================= ANIMATIONS ================= */
+
+/* fade naik */
+.fade-up {
+    opacity: 0;
+    animation: fadeUp 1.2s ease forwards;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* zoom lembut */
+.soft-zoom {
+    opacity: 0;
+    animation: softZoom 1.3s ease forwards;
+}
+
+@keyframes softZoom {
+    from { opacity: 0; transform: scale(0.96); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+/* bunga melayang */
+.float-slow {
+    animation: floatSlow 9s ease-in-out infinite;
+}
+
+.float-slower {
+    animation: floatSlow 13s ease-in-out infinite;
+}
+
+@keyframes floatSlow {
+    0%   { transform: translateY(0px); }
+    50%  { transform: translateY(-18px); }
+    100% { transform: translateY(0px); }
+}
+
+/* ================= STYLE ================= */
+
+.bg-invite {
+    background-image: url('img/background2.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+.glass {
+    background: rgba(255,255,255,0.88);
+    backdrop-filter: blur(18px);
+}
+
+.flower {
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    pointer-events: none;
+
+    -webkit-mask-image: radial-gradient(
+        ellipse at center,
+        black 55%,
+        transparent 100%
+    );
+    mask-image: radial-gradient(
+        ellipse at center,
+        black 55%,
+        transparent 100%
+    );
+}
+</style>
+</head>
+
+<body class="text-neutral-800 overflow-x-hidden">
+
+<!-- ================= HERO ================= -->
+<section class="min-h-screen bg-invite relative flex items-center justify-center px-4 sm:px-6 overflow-hidden">
+
+    <div class="absolute inset-0 bg-white/65"></div>
+
+    <!-- bunga -->
+    <div class="flower float-slower left-[-40px] top-[-40px] w-40 h-40 sm:w-56 sm:h-56 md:w-72 md:h-72 opacity-80"
+         style="background-image:url('img/background1.png')"></div>
+
+    <div class="flower float-slow right-[-40px] bottom-[-40px] w-40 h-40 sm:w-56 sm:h-56 md:w-72 md:h-72 opacity-80"
+         style="background-image:url('img/background1.png')"></div>
+
+    <div class="flower float-slow left-6 bottom-24 w-16 h-16 opacity-45 hidden sm:block"
+         style="background-image:url('img/gambar1-removebg-preview.png')"></div>
+
+    <div class="flower float-slower right-10 top-28 w-14 h-14 opacity-45 hidden sm:block"
+         style="background-image:url('img/gambar1-removebg-preview.png')"></div>
+
+    <!-- kartu -->
+    <div class="relative z-10 w-full max-w-md sm:max-w-xl glass rounded-[2.5rem] sm:rounded-[3rem]
+                p-8 sm:p-12 md:p-14 text-center shadow-2xl soft-zoom">
+
+        <p class="tracking-widest text-xs sm:text-sm uppercase text-neutral-500 mb-3 sm:mb-4">
+            Special Appreciation
+        </p>
+
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-semibold mb-4 sm:mb-6">
+            Gina Afdalia
+        </h1>
+
+        <p class="text-base sm:text-lg md:text-xl text-neutral-600 mb-5 sm:mb-6">
+            Selamat menyelesaikan Ujian Akhir
+        </p>
+
+        <div class="w-20 sm:w-24 h-[2px] bg-neutral-400 mx-auto mb-6 sm:mb-8"></div>
+
+        <p class="text-sm sm:text-base md:text-lg text-neutral-700 leading-relaxed">
+            Sebuah perjalanan panjang telah kamu lewati dengan ketekunan,
+            kesabaran, dan dedikasi yang luar biasa.
+        </p>
+    </div>
+</section>
+
+<!-- ================= PESAN ================= -->
+<section class="py-24 sm:py-32 px-4 sm:px-6 bg-neutral-50 relative overflow-hidden">
+
+    <div class="flower float-slow left-[-30px] top-1/2 w-28 h-28 opacity-25"
+         style="background-image:url('img/gambar2-removebg-preview.png')"></div>
+
+    <div class="flower float-slower right-[-30px] top-1/3 w-24 h-24 opacity-25"
+         style="background-image:url('img/gambar2-removebg-preview.png')"></div>
+
+    <div class="max-w-3xl mx-auto text-center fade-up">
+        <h2 class="text-3xl sm:text-4xl font-semibold mb-8 sm:mb-10">
+            Perjalanan yang Tidak Mudah
+        </h2>
+
+        <p class="text-base sm:text-lg leading-relaxed text-neutral-600 mb-5">
+            Hari-hari panjang, tuntutan akademik, dan rasa lelah yang tak jarang datang —
+            semua itu kamu hadapi dengan kepala tegak.
+        </p>
+
+        <p class="text-base sm:text-lg leading-relaxed text-neutral-600">
+            Kini kamu berdiri di titik yang membuktikan bahwa semua usaha itu berarti.
+        </p>
+    </div>
+</section>
+
+<!-- ================= HARAPAN ================= -->
+<section class="py-24 sm:py-32 px-4 sm:px-6 bg-invite relative overflow-hidden">
+
+    <div class="absolute inset-0 bg-white/70"></div>
+
+    <div class="flower float-slow left-[-40px] top-[-40px] w-44 h-44 sm:w-52 sm:h-52 opacity-50"
+         style="background-image:url('img/gambar1-removebg-preview.png')"></div>
+
+    <div class="flower float-slower right-[-40px] bottom-[-40px] w-44 h-44 sm:w-52 sm:h-52 opacity-50"
+         style="background-image:url('img/gambar1-removebg-preview.png')"></div>
+
+    <div class="relative max-w-xl sm:max-w-3xl mx-auto text-center glass rounded-[2.5rem]
+                px-8 sm:px-10 py-12 sm:py-16 shadow-xl fade-up">
+
+        <h2 class="text-3xl sm:text-4xl font-medium mb-6 sm:mb-8">
+            Untuk Masa Depanmu
+        </h2>
+
+        <p class="text-base sm:text-lg md:text-xl leading-relaxed text-neutral-600">
+            Semoga langkah-langkahmu ke depan dipenuhi ketenangan,
+            keberanian, dan makna. Dunia kesehatan membutuhkan
+            sosok yang cakap sekaligus penuh empati.
+        </p>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="py-20 sm:py-24 px-4 sm:px-6 bg-neutral-100 relative overflow-hidden">
+
+    <div class="flower float-slow left-6 bottom-6 w-16 h-16 opacity-30"
+         style="background-image:url('img/gambar2-removebg-preview.png')"></div>
+
+    <div class="flower float-slower right-6 top-6 w-16 h-16 opacity-30"
+         style="background-image:url('img/gambar2-removebg-preview.png')"></div>
+
+    <div class="max-w-xl mx-auto text-center fade-up">
+        <p class="text-neutral-500 mb-4 sm:mb-6">
+            Dengan penuh rasa hormat dan apresiasi
+        </p>
+
+        <h3 class="text-xl sm:text-2xl font-medium">
+            Untuk Gina Afdalia
+        </h3>
+
+        <p class="text-neutral-400 mt-2">
+            Calon perawat profesional
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>
